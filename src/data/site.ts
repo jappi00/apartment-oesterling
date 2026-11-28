@@ -19,7 +19,7 @@ export const site = {
 type Localized = Record<Lang, string>;
 
 export const prices: { label: Localized; amount: number }[] = [
-  { label: { de: "Erste Person", en: "First guest" }, amount: 40 },
+  { label: { de: "Erste Person", en: "First guest" }, amount: 42 },
   { label: { de: "Jede weitere Person", en: "Each additional guest" }, amount: 25 },
   { label: { de: "Kinder von 4 bis 12 Jahren", en: "Children aged 4 to 12" }, amount: 12 },
 ];
